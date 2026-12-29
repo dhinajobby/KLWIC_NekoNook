@@ -11,7 +11,7 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 - Dhina Jobby - ASIET
 - Malavika A - ASIET
 
-**Hosted Project Link (if available):** [Link]
+**Hosted Project Link (if available):** [[Link]](https://dhinajobby.github.io/KLWIC_NekoNook/)
 
 ## Project Description
  NekoNook Intelligence is a web dashboard that helps a small business make decisions from its own data instead of guesswork. It is demonstrated on a Japanese-style gaming café, using 180 days of synthetic booking, sales, inventory and feedback data.
