@@ -1,39 +1,54 @@
-# [Project Name]
+# NekoNook
 
 **KLWIC Business Analytics Hackathon**  
 Theme: Empowering MSMEs through Data-Driven Intelligence
 
 ## Basic Details
 
-**Team Name:** [Team name]
+**Team Name:** Codestorm
 
 **Team Members:**
-- [Name] - [College]
-- [Name] - [College]
+- Dhina Jobby - ASIET
+- Malavika A - ASIET
 
 **Hosted Project Link (if available):** [Link]
 
 ## Project Description
-[Describe your project in 2–3 lines.]
+ NekoNook Intelligence is a web dashboard that helps a small business make decisions from its own data instead of guesswork. It is demonstrated on a Japanese-style gaming café, using 180 days of synthetic booking, sales, inventory and feedback data.
 
 ## Problem Statement
-[What MSME business problem are you solving?]
+Small businesses collect data but rarely have the tools or skills to analyse it, so pricing, stock and marketing decisions are often made on intuition.
 
 ## Proposed Solution
-[How does your solution address the problem? What makes it different?]
+We propose NekoNook Intelligence, an AI-enabled analytics dashboard that turns an MSME's everyday business records into clear decisions. The prototype uses synthetic data from a gaming café.
+The solution works in four steps:
+
+Collect: bookings, sales, inventory, operations and feedback data are read from an Excel file.
+Analyse: Python measures revenue, profit, room use, peak hours, stock levels and customer behaviour.
+Predict: a regression model forecasts revenue and booking demand for up to 30 days, and k-means clustering groups customers.
+Recommend: the dashboard suggests actions, such as pausing excess stock orders, filling quiet weekdays and winning back inactive customers.
 
 ## Key Features
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
+- Overview: revenue, profit, bookings, monthly trends, room performance and popular games.
+- Demand forecasting: predicts revenue and booked room-hours for the next 7, 14 or 30 days.
+- Peak-time analysis: shows busy and quiet slots by day and start time.
+- Inventory: tracks stock cover and margins, and suggests when to order or pause.
+- Customer insights: groups customers by visits, spending and recency, and summarises feedback.
+- Advisor: gives recommendations and a what-if tool for testing weekday discounts.
 
 ## Technical Details
-- **Languages:** [Languages used]
-- **Frameworks and Libraries:** [Frameworks and libraries used]
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Frameworks and Libraries:** pandas, NumPy, scikit-learn, openpyxl, Google Fonts. No front-end framework is used, and charts are drawn with SVG and CSS.
 - **Database and Tools:** [Database and tools used]
 
 ### System Architecture
-[Add a simple diagram or briefly explain how the system works.]
+Excel dataset
+      ↓
+build.py (cleaning, analysis, forecasting, clustering)
+      ↓
+Results as JSON, inserted into template.html
+      ↓
+index.html (interactive dashboard in the browser)
 
 ## Data Analytics and AI
 - **Dataset:** [Data used and its source; mention if synthetic.]
