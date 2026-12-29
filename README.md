@@ -8,8 +8,8 @@ Theme: Empowering MSMEs through Data-Driven Intelligence
 **Team Name:** Codestorm
 
 **Team Members:**
-- Dhina Jobby - ASIET
-- Malavika A - ASIET
+- Dhina Jobby - Adi Shankara institute of engineering and technology
+- Malavika A - Adi Shankara institute of engineering and technology
 
 **Hosted Project Link (if available):** [[Link]](https://dhinajobby.github.io/KLWIC_NekoNook/)
 
