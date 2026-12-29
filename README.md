@@ -59,11 +59,11 @@ index.html (interactive dashboard in the browser)
 ## Business Impact
 NekoNook Intelligence helps MSME owners replace guesswork with evidence by bringing sales, demand, inventory and customer insights into one dashboard.
 
-Better decisions: forecasts and peak-time analysis help owners plan staff, stock and offers in advance.
-Lower costs: stock-cover tracking shows overstocked items, so less money is tied up in inventory.
-Higher profitability: weekday offers, comeback campaigns and fewer no-shows could increase revenue. These gains have not yet been tested in a real business.
-Feasibility: it uses free, open-source tools and static hosting, with no server or database to maintain.
-Scalability: the same approach can be adapted to cafés, salons, shops and other MSMEs. This needs changes to match each business's data, and larger deployments would need a database and automatic data updates. feasibility and scalability.]
+- Better decisions: forecasts and peak-time analysis help owners plan staff, stock and offers in advance.
+- Lower costs: stock-cover tracking shows overstocked items, so less money is tied up in inventory.
+- Higher profitability: weekday offers, comeback campaigns and fewer no-shows could increase revenue. These gains have not yet been tested in a real business.
+- Feasibility: it uses free, open-source tools and static hosting, with no server or database to maintain.
+- Scalability: the same approach can be adapted to cafés, salons, shops and other MSMEs. This needs changes to match each business's data, and larger deployments would need a database and automatic data updates. feasibility and scalability.]
 
 ## Installation and Setup
 
@@ -91,8 +91,8 @@ Demand forecasting predicts revenue and booked room-hours for the next 7, 14 or 
 [Demo video link, if available.]
 
 ## Team Contributions
-- [Member name]: [Contribution]
-- [Member name]: [Contribution]
+- Dhina: Set up Github repo, ran and tested the code, publish website
+- Malavika: acquired and rewieved dataset, and wrote the project documentation
 
 ---
 Built at the KLWIC Business Analytics Hackathon.
