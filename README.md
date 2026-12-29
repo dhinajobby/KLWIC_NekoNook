@@ -23,10 +23,10 @@ Small businesses collect data but rarely have the tools or skills to analyse it,
 We propose NekoNook Intelligence, an AI-enabled analytics dashboard that turns an MSME's everyday business records into clear decisions. The prototype uses synthetic data from a gaming café.
 The solution works in four steps:
 
-Collect: bookings, sales, inventory, operations and feedback data are read from an Excel file.
-Analyse: Python measures revenue, profit, room use, peak hours, stock levels and customer behaviour.
-Predict: a regression model forecasts revenue and booking demand for up to 30 days, and k-means clustering groups customers.
-Recommend: the dashboard suggests actions, such as pausing excess stock orders, filling quiet weekdays and winning back inactive customers.
+- Collect: bookings, sales, inventory, operations and feedback data are read from an Excel file.
+- Analyse: Python measures revenue, profit, room use, peak hours, stock levels and customer behaviour.
+- Predict: a regression model forecasts revenue and booking demand for up to 30 days, and k-means clustering groups customers.
+- Recommend: the dashboard suggests actions, such as pausing excess stock orders, filling quiet weekdays and winning back inactive customers.
 
 ## Key Features
 - Overview: revenue, profit, bookings, monthly trends, room performance and popular games.
